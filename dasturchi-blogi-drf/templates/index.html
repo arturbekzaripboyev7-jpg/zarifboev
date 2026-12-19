@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dasturchi blogi — Dasturlash va ta'lim haqida qisqa maqolalar</title>
+  <meta name="description" content="Dasturlash va ta'lim haqida qisqa maqolalar">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body class="shell-centered layout-feed">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span class="date-line">✍️ Maqolalar to'plami</span>
+      <div id="userBox" class="user-box"></div>
+    </div>
+    <h1>Dasturchi blogi</h1>
+    <p class="tagline">Dasturlash va ta'lim haqida qisqa maqolalar</p>
+  </header>
+
+  <main class="container narrow">
+    <div id="chips" class="chips" aria-label="Ruknlar"></div>
+    <form id="filters" class="filters line" role="search">
+        <input type="search" name="search" placeholder="Qidirish: sarlavha, ruknlar" aria-label="Qidiruv">
+    </form>
+    
+    <div id="list" class="list feed"></div>
+    <nav id="pager" class="pager" aria-label="Sahifalar"></nav>
+  </main>
+
+  <footer class="footer">Dasturchi blogi · <a href="/api/docs/">Swagger</a> · <a href="/api/redoc/">Redoc</a> · <a href="/api/">API</a> · <a href="/admin/">Admin</a></footer>
+
+  <dialog id="modal" class="modal">
+    <button class="modal-close" data-close aria-label="Yopish">×</button>
+    <div id="modalBody"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="{% static 'js/app.js' %}"></script>
+</body>
+</html>
